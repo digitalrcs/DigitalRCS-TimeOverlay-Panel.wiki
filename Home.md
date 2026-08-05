@@ -6,12 +6,12 @@ DigitalRCS-TimeOverlay-Panel is a Grafana panel visualization that combines Graf
 
 ## Documentation
 
-- [User guide](User-Guide.md) - Add the panel, navigate the timeline, create ranges, and add notes.
-- [Data sources](Data-Sources.md) - Required Grafana data shapes, CSV, Splunk, SQL, and dynamic series.
-- [Panel configuration](Panel-Configuration.md) - Colors, opacity, points, line style, legend, and toolbar settings.
-- [Deployment](Deployment.md) - Prebuilt installation and production deployment guidance.
-- [Developer guide](Developer-Guide.md) - Architecture, local development, tests, packaging, and releases.
-- [Troubleshooting](Troubleshooting.md) - Common installation, data, display, save, and export problems.
+- [User guide](User-Guide) - Add the panel, navigate the timeline, create ranges, and add notes.
+- [Data sources](Data-Sources) - Required Grafana data shapes, CSV, Splunk, SQL, and dynamic series.
+- [Panel configuration](Panel-Configuration) - Colors, opacity, points, line style, legend, and toolbar settings.
+- [Deployment](Deployment) - Prebuilt installation and production deployment guidance.
+- [Developer guide](Developer-Guide) - Architecture, local development, tests, packaging, and releases.
+- [Troubleshooting](Troubleshooting) - Common installation, data, display, save, and export problems.
 
 ## Project links
 
