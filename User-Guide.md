@@ -1,5 +1,17 @@
 # User guide
 
+
+## Independent zoom (1.2.0)
+
+In the panel editor, set **Zoom behavior**:
+
+- **This panel only** (default): drag to zoom or use the zoom buttons without changing the dashboard time picker or other panels. Zoom out is capped at the dashboard range; **Zoom all** resets to that range.
+- **Entire dashboard**: retains the previous behavior, changing Grafana's shared time range and refreshing the affected panels.
+
+Panel-only zoom uses data already loaded; it does not request finer-resolution samples. The viewport is temporary and resets when the dashboard time range changes, including a moving relative range on refresh, when the mode changes, or when the panel reloads. A panel time override, if configured, supplies the reset bounds for that panel. Existing saved panels without a zoom setting now use panel-only zoom; select Entire dashboard to retain the old behavior.
+
+Range overlays keep their timestamps and durations while the visible portion is clipped to the zoomed window. Notes retain their position within the panel. Save the dashboard to persist the zoom behavior setting and overlays; the temporary zoom window is not saved or included in a separately rendered report.
+
 ## Add the panel
 
 1. Open a Grafana dashboard and select **Add visualization**.
@@ -28,12 +40,14 @@ The toolbar is automatically omitted from Grafana render routes used for image a
 
 1. Select **Range**.
 2. Drag from the desired start time to the desired end time.
-3. The highlighted overlay displays the elapsed duration.
-4. Select and drag the overlay to move it without changing its length.
-5. Select the overlay and drag either edge handle to adjust its start or end.
-6. Save the dashboard to persist it.
+3. The highlighted overlay displays the elapsed duration in a box below the range so it remains readable for narrow selections.
+4. To set an exact span, select the duration box, enter a compact value such as `2d 1h 14m`, `6h 30m`, or `45m`, and press **Enter** or leave the field.
+5. Select and drag the overlay to move it without changing its length.
+6. Select the overlay and drag either edge handle to adjust its start or end.
+7. Save the dashboard to persist it.
 
 Duration labels automatically use milliseconds, seconds, minutes, hours, or days as appropriate.
+The range start stays fixed when the requested duration fits. Near the end of the original timeline, the panel shifts the range left as needed. Durations longer than the original timeline are capped to the full timeline. Invalid or zero durations are not applied.
 
 ## Add and edit a note
 
