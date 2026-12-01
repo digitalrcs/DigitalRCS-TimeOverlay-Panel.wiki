@@ -28,6 +28,6 @@ DigitalRCS-TimeOverlay-Panel is a datasource-neutral Grafana panel visualization
 
 ## Versioned documentation
 
-The [multi-page user guide](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel/tree/docs/multi-page-documentation/catalog-docs) covers setup, supported workflows, options, and troubleshooting. These development-branch pages will ship with the next release that includes the documentation integration.
+The [multi-page user guide](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel/tree/main/catalog-docs) covers setup, supported workflows, options, and troubleshooting. The pages are maintained alongside the plugin source and ship with releases that include the documentation integration.
 
 The Grafana catalog Documentation tab requires a new plugin release containing these pages and Grafana approval; a GitHub documentation update alone does not update the catalog.

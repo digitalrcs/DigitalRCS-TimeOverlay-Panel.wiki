@@ -10,4 +10,4 @@
 - [Troubleshooting](Troubleshooting)
 - [Source repository](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel)
 - [DigitalRCS](https://www.digitalrcs.com)
-- [Versioned user guide](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel/tree/docs/multi-page-documentation/catalog-docs)
+- [Versioned user guide](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel/tree/main/catalog-docs)
