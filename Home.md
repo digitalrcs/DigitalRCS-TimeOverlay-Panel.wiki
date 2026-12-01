@@ -25,3 +25,9 @@ DigitalRCS-TimeOverlay-Panel is a datasource-neutral Grafana panel visualization
 - Self-hosted Grafana and Grafana Enterprise support unsigned installation when the plugin ID is explicitly allowed.
 - Grafana Cloud requires a catalog-published plugin; it does not support the unsigned installation path.
 - Any normal Grafana datasource can be used when its result includes a typed time field and one or more numeric fields.
+
+## Versioned documentation
+
+The [multi-page user guide](https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel/tree/docs/multi-page-documentation/catalog-docs) covers setup, supported workflows, options, and troubleshooting. These development-branch pages will ship with the next release that includes the documentation integration.
+
+The Grafana catalog Documentation tab requires a new plugin release containing these pages and Grafana approval; a GitHub documentation update alone does not update the catalog.
